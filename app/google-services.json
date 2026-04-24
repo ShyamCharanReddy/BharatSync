@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "705624311267",
+    "project_id": "appandroidtourism",
+    "storage_bucket": "appandroidtourism.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:705624311267:android:2f2bef160ed3d52db08cd6",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtzqmwtyNZP_M4t1PZGbRjGGoCY666AGc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
