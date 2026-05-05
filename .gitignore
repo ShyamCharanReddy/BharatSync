@@ -7,9 +7,20 @@
 /.idea/workspace.xml
 /.idea/navEditor.xml
 /.idea/assetWizardSettings.xml
+/.idea/deploymentTargetSelector.xml
+/.idea/deviceManager.xml
 .DS_Store
 /build
 /captures
 .externalNativeBuild
 .cxx
 local.properties
+
+# Python report generation artifacts
+.report_venv/
+generate_report.py
+report_style.css
+BharatSync_Project_Report.*
+
+# Kotlin daemon
+.kotlin/
