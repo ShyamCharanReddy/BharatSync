@@ -1,0 +1,588 @@
+<!DOCTYPE html><html><head><title></title><meta charset="utf-8"><style>body {
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 12pt;
+  line-height: 1.75;
+  color: #1a1a1a;
+}
+h1 { font-size: 22pt; font-weight: 700; color: #0d2e6e; margin-bottom: 6px; }
+h2 { font-size: 15pt; font-weight: 700; color: #0d2e6e; border-bottom: 2px solid #e86c00; padding-bottom: 4px; margin-top: 28px; }
+h3 { font-size: 12pt; font-weight: 600; color: #1a3f8a; margin-top: 18px; }
+h4 { font-size: 11pt; font-weight: 600; color: #333; margin-top: 14px; }
+.cover { text-align: center; padding: 40px 0 30px 0; border-bottom: 3px double #0d2e6e; margin-bottom: 30px; }
+.cover-title { font-size: 28pt; font-weight: 700; color: #e86c00; display: block; margin-bottom: 6px; }
+.cover-subtitle { font-size: 16pt; font-weight: 600; color: #0d2e6e; display: block; }
+table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 11pt; }
+th { background: #0d2e6e; color: #fff; padding: 8px 12px; text-align: left; font-size: 10pt; }
+td { padding: 7px 12px; border: 1px solid #ccc; vertical-align: top; }
+tr:nth-child(even) td { background: #f4f7ff; }
+code, pre { background: #f0f0f0; padding: 2px 5px; border-radius: 3px; font-size: 10pt; }
+pre { padding: 10px 14px; }
+blockquote { border-left: 4px solid #e86c00; padding: 8px 16px; color: #555; font-style: italic; background: #fff8f2; margin: 12px 0; }
+ul, ol { margin: 8px 0 8px 20px; }
+li { margin-bottom: 4px; }
+hr { border: none; border-top: 1px solid #ccc; margin: 20px 0; }
+a { color: #0d2e6e; }
+/*# sourceURL=report_style.css*/</style><style>pre code.hljs {
+  display: block;
+  overflow-x: auto;
+  padding: 1em
+}
+code.hljs {
+  padding: 3px 5px
+}
+/*!
+  Theme: GitHub
+  Description: Light theme as seen on github.com
+  Author: github.com
+  Maintainer: @Hirse
+  Updated: 2021-05-15
+
+  Outdated base version: https://github.com/primer/github-syntax-light
+  Current colors taken from GitHub's CSS
+*/
+.hljs {
+  color: #24292e;
+  background: #ffffff
+}
+.hljs-doctag,
+.hljs-keyword,
+.hljs-meta .hljs-keyword,
+.hljs-template-tag,
+.hljs-template-variable,
+.hljs-type,
+.hljs-variable.language_ {
+  /* prettylights-syntax-keyword */
+  color: #d73a49
+}
+.hljs-title,
+.hljs-title.class_,
+.hljs-title.class_.inherited__,
+.hljs-title.function_ {
+  /* prettylights-syntax-entity */
+  color: #6f42c1
+}
+.hljs-attr,
+.hljs-attribute,
+.hljs-literal,
+.hljs-meta,
+.hljs-number,
+.hljs-operator,
+.hljs-variable,
+.hljs-selector-attr,
+.hljs-selector-class,
+.hljs-selector-id {
+  /* prettylights-syntax-constant */
+  color: #005cc5
+}
+.hljs-regexp,
+.hljs-string,
+.hljs-meta .hljs-string {
+  /* prettylights-syntax-string */
+  color: #032f62
+}
+.hljs-built_in,
+.hljs-symbol {
+  /* prettylights-syntax-variable */
+  color: #e36209
+}
+.hljs-comment,
+.hljs-code,
+.hljs-formula {
+  /* prettylights-syntax-comment */
+  color: #6a737d
+}
+.hljs-name,
+.hljs-quote,
+.hljs-selector-tag,
+.hljs-selector-pseudo {
+  /* prettylights-syntax-entity-tag */
+  color: #22863a
+}
+.hljs-subst {
+  /* prettylights-syntax-storage-modifier-import */
+  color: #24292e
+}
+.hljs-section {
+  /* prettylights-syntax-markup-heading */
+  color: #005cc5;
+  font-weight: bold
+}
+.hljs-bullet {
+  /* prettylights-syntax-markup-list */
+  color: #735c0f
+}
+.hljs-emphasis {
+  /* prettylights-syntax-markup-italic */
+  color: #24292e;
+  font-style: italic
+}
+.hljs-strong {
+  /* prettylights-syntax-markup-bold */
+  color: #24292e;
+  font-weight: bold
+}
+.hljs-addition {
+  /* prettylights-syntax-markup-inserted */
+  color: #22863a;
+  background-color: #f0fff4
+}
+.hljs-deletion {
+  /* prettylights-syntax-markup-deleted */
+  color: #b31d28;
+  background-color: #ffeef0
+}
+.hljs-char.escape_,
+.hljs-link,
+.hljs-params,
+.hljs-property,
+.hljs-punctuation,
+.hljs-tag {
+  /* purposely ignored */
+  
+}/*# sourceURL=/home/shyam-charan/.npm/_npx/55158e48eb5c59f7/node_modules/highlight.js/styles/github.css*/</style></head>
+	<body class="">
+		<div class="cover">
+
+<div style="font-size:40px;margin-bottom:8px;">🇮🇳</div>
+
+<p><span class="cover-title">BharatSync</span>
+<span class="cover-subtitle">Project Report</span></p>
+<p><br><br></p>
+<p><strong>Course Code:</strong> CSE225</p>
+<p><strong>Course Title:</strong> Developing Android Apps</p>
+<hr>
+<p><strong>Submitted By:</strong></p>
+<p>Name: <strong>K. Shyam Charan Reddy</strong></p>
+<p>Registration No.: <strong>12322637</strong></p>
+<hr>
+<p><strong>Submitted To:</strong></p>
+<p><strong>Dr. Anuj Sharma</strong></p>
+<p><em>School of Computer Science &amp; Engineering</em></p>
+<p><strong>LOVELY PROFESSIONAL UNIVERSITY</strong></p>
+<p>Punjab, India — Spring 2025</p>
+</div>
+
+<hr>
+<h2 id="declaration">DECLARATION</h2>
+<p>I, <strong>K. Shyam Charan Reddy</strong>, a student of Bachelor of Technology under CSE discipline at Lovely Professional University, Punjab, hereby declare that all the information furnished in this project report is based on my own work and is genuine. The project <strong>BharatSync</strong> has been developed by me as part of the coursework for CSE225 — Developing Android Apps.</p>
+<p><strong>Your Name:</strong> K. Shyam Charan Reddy</p>
+<p><strong>Registration Number:</strong> 12322637</p>
+<hr>
+<h2 id="table-of-contents">Table of Contents</h2>
+<ol>
+<li>Project Description</li>
+<li>Technology Used (Front End / Back End)</li>
+<li>Screenshots of the Project</li>
+<li>Conclusion</li>
+<li>Future Scope</li>
+<li>GitHub URL Link</li>
+</ol>
+<hr>
+<div style="page-break-after:always"></div>
+
+<h2 id="1-project-description">1. Project Description</h2>
+<h3 id="11-introduction">1.1 Introduction</h3>
+<p><strong>BharatSync</strong> is an AI-powered Android application built to promote the <em>Atmanirbhar Bharat</em> (Self-Reliant India) and <em>Vocal for Local</em> initiatives. It bridges the gap between modern travelers and India's rich, often-overlooked cultural heritage by leveraging Artificial Intelligence, real-time mapping, and gamification.</p>
+<p>The application was developed for the <strong>AICTE Student Innovation Challenge</strong> and targets domestic tourists, cultural enthusiasts, and travelers who wish to discover authentic India beyond the mainstream tourist circuit.</p>
+<h3 id="12-purpose--motivation">1.2 Purpose &amp; Motivation</h3>
+<p>India has thousands of heritage sites, GI-tagged products, and local artisans that remain undiscovered by most travelers. Existing travel applications focus heavily on popular destinations and ignore the grassroots cultural fabric of India. BharatSync was created with a clear mission:</p>
+<ul>
+<li><strong>Discover</strong> hidden heritage gems not listed on mainstream travel apps.</li>
+<li><strong>Support</strong> GI-tagged (Geographical Indication) local artisans and Swadeshi products.</li>
+<li><strong>Engage</strong> users through gamification — the Digital Heritage Passport with badges and points.</li>
+<li><strong>Plan</strong> personalized AI-generated travel itineraries focused on authentic local experiences.</li>
+</ul>
+<h3 id="13-scope-of-the-project">1.3 Scope of the Project</h3>
+<p>BharatSync covers the following functional domains:</p>
+<table>
+<thead>
+<tr>
+<th>Domain</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>User Authentication</strong></td>
+<td>Secure login/registration via Firebase Authentication</td>
+</tr>
+<tr>
+<td><strong>Hidden Gems Map</strong></td>
+<td>Real-time map of 15+ curated heritage sites + OpenStreetMap live data</td>
+</tr>
+<tr>
+<td><strong>AI Itinerary Planner</strong></td>
+<td>Groq-powered (Llama 3.3-70B) personalized travel planning</td>
+</tr>
+<tr>
+<td><strong>GI Tag Scanner</strong></td>
+<td>ML Kit-based QR/barcode scanner for local handicrafts</td>
+</tr>
+<tr>
+<td><strong>Heritage Passport</strong></td>
+<td>Gamified progress system — points, badges, visit tracking</td>
+</tr>
+<tr>
+<td><strong>Cultural Calendar</strong></td>
+<td>Pan-India festival directory with one-tap itinerary generation</td>
+</tr>
+<tr>
+<td><strong>Explore Screen</strong></td>
+<td>Curated discovery feed of local spots and cultural events</td>
+</tr>
+</tbody></table>
+<h3 id="14-target-users">1.4 Target Users</h3>
+<ul>
+<li><strong>Primary:</strong> Domestic tourists aged 18–45 interested in experiencing authentic, non-mainstream Indian culture.</li>
+<li><strong>Secondary:</strong> International travelers seeking unique cultural immersion experiences.</li>
+<li><strong>Tertiary:</strong> Local artisans and small heritage tourism operators who benefit from increased visibility.</li>
+</ul>
+<hr>
+<div style="page-break-after:always"></div>
+
+<h2 id="2-technology-used">2. Technology Used</h2>
+<h3 id="21-front-end-android-ui">2.1 Front End (Android UI)</h3>
+<p>The entire UI is built using <strong>Jetpack Compose</strong> — Google's modern, declarative UI toolkit for Android. All screens are written in Kotlin and follow Material Design 3 principles.</p>
+<table>
+<thead>
+<tr>
+<th>Technology</th>
+<th>Version / Details</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Jetpack Compose</strong></td>
+<td>BOM 2024.x</td>
+<td>Declarative Android UI framework</td>
+</tr>
+<tr>
+<td><strong>Material Design 3</strong></td>
+<td>Compose Material3</td>
+<td>Component library &amp; theming system</td>
+</tr>
+<tr>
+<td><strong>Kotlin</strong></td>
+<td>1.9+</td>
+<td>Primary programming language</td>
+</tr>
+<tr>
+<td><strong>Jetpack Navigation</strong></td>
+<td>2.7.7</td>
+<td>Type-safe screen navigation with deep links</td>
+</tr>
+<tr>
+<td><strong>CameraX</strong></td>
+<td>1.3.x</td>
+<td>Camera integration for the Scanner screen</td>
+</tr>
+<tr>
+<td><strong>OSMDroid</strong></td>
+<td>Latest</td>
+<td>Free OpenStreetMap tile rendering (no billing)</td>
+</tr>
+</tbody></table>
+<h4 id="ui-screens">UI Screens</h4>
+<ol>
+<li><strong>Login / Register Screen</strong> — Firebase email/password authentication with animated transitions</li>
+<li><strong>Home Screen</strong> — Dashboard with "Gem of the Day," quick navigation tiles, and heritage stats</li>
+<li><strong>Map Screen</strong> — Interactive OSMDroid map with 15 seeded heritage site markers + live OSM fetch</li>
+<li><strong>Itinerary Screen</strong> — AI chat-style interface for generating multi-day travel plans</li>
+<li><strong>Scanner Screen</strong> — CameraX viewfinder + ML Kit barcode detection overlay</li>
+<li><strong>Explore Screen</strong> — Scrollable discovery feed of cultural sites</li>
+<li><strong>Cultural Calendar Screen</strong> — Filterable list of India's major festivals</li>
+<li><strong>Heritage Passport Screen</strong> — User's gamified progress: badges, points, visit counts</li>
+</ol>
+<h3 id="22-back-end--services">2.2 Back End &amp; Services</h3>
+<table>
+<thead>
+<tr>
+<th>Technology</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Firebase Authentication</strong></td>
+<td>User sign-in, registration, and session management</td>
+</tr>
+<tr>
+<td><strong>Room Database (SQLite)</strong></td>
+<td>Local offline persistence for heritage sites and user passport</td>
+</tr>
+<tr>
+<td><strong>Retrofit 2</strong></td>
+<td>HTTP client for REST API communication</td>
+</tr>
+<tr>
+<td><strong>Groq API (Llama 3.3-70B)</strong></td>
+<td>LLM inference for AI itinerary generation</td>
+</tr>
+<tr>
+<td><strong>Overpass API (OpenStreetMap)</strong></td>
+<td>Free, no-key heritage site data across India</td>
+</tr>
+<tr>
+<td><strong>BharatSync Internal API</strong></td>
+<td>Backend at <code>api.bharatsync.com</code> for additional features</td>
+</tr>
+</tbody></table>
+<h3 id="23-ai--machine-learning">2.3 AI &amp; Machine Learning</h3>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Technology</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>AI Itinerary Planner</strong></td>
+<td>Groq (Llama 3.3-70B-versatile)</td>
+<td>Generates day-by-day itineraries themed around Atmanirbhar Bharat, with local food, hidden gems, GI artisans, and festivals</td>
+</tr>
+<tr>
+<td><strong>GI Tag Scanner</strong></td>
+<td>ML Kit Barcode Scanning</td>
+<td>Scans QR codes on GI-tagged products in real-time; maps to handicraft database via <code>GiTagAnalyzer</code></td>
+</tr>
+<tr>
+<td><strong>Object Detection</strong></td>
+<td>ML Kit Object Detection</td>
+<td>Supplementary visual recognition for handicraft items</td>
+</tr>
+</tbody></table>
+<h3 id="24-architecture--design-patterns">2.4 Architecture &amp; Design Patterns</h3>
+<p>BharatSync follows <strong>Clean Architecture</strong> with <strong>MVVM (Model-View-ViewModel)</strong>:</p>
+<pre><code>UI Layer (Compose Screens)
+    │
+ViewModel Layer (StateFlow + Hilt)
+    │
+Repository Layer (Single Source of Truth)
+    │
+Data Sources (Room DB + Retrofit APIs + Firebase)
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Pattern</th>
+<th>Tool</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Dependency Injection</td>
+<td>Hilt (Dagger) — <code>@Module</code>, <code>@Singleton</code>, <code>@Provides</code></td>
+</tr>
+<tr>
+<td>Reactive State</td>
+<td>Kotlin StateFlow &amp; Flow</td>
+</tr>
+<tr>
+<td>Offline-First</td>
+<td>Room with 7-day cache TTL for heritage data</td>
+</tr>
+<tr>
+<td>Async Handling</td>
+<td>Kotlin Coroutines (<code>Dispatchers.IO</code>)</td>
+</tr>
+</tbody></table>
+<h3 id="25-build--devops">2.5 Build &amp; DevOps</h3>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Gradle KTS (Kotlin DSL)</td>
+<td>Build configuration with version catalog (<code>libs.versions.toml</code>)</td>
+</tr>
+<tr>
+<td>KSP (Kotlin Symbol Processing)</td>
+<td>Used by Hilt and Room for compile-time code generation</td>
+</tr>
+<tr>
+<td>Google Services Plugin</td>
+<td>Firebase integration and configuration</td>
+</tr>
+<tr>
+<td>BuildConfig</td>
+<td>Securely injects <code>GROQ_API_KEY</code> from <code>local.properties</code> at build time</td>
+</tr>
+</tbody></table>
+<ul>
+<li><strong>Min SDK:</strong> 26 (Android 8.0) — covers ~95% of active Android devices</li>
+<li><strong>Target SDK:</strong> 36 (Android 14)</li>
+<li><strong>Language:</strong> Kotlin (JVM Target 17)</li>
+</ul>
+<hr>
+<div style="page-break-after:always"></div>
+
+<h2 id="3-screenshots-of-the-project">3. Screenshots of the Project</h2>
+<blockquote>
+<p><em>The following section describes each key screen of the BharatSync application.</em></p>
+</blockquote>
+<h3 id="31-login--registration-screen">3.1 Login &amp; Registration Screen</h3>
+<p>The login screen features a full-gradient background with saffron and deep blue tones, animated slide-in transitions, and toggles between Login and Register modes. Firebase Authentication handles secure credential management.</p>
+<p><strong>Key elements:</strong></p>
+<ul>
+<li>Email &amp; password fields with show/hide password toggle</li>
+<li>Register mode with display name input</li>
+<li>Animated error messaging</li>
+<li>Bottom navigation bar appears post-authentication</li>
+</ul>
+<hr>
+<h3 id="32-home-screen--dashboard">3.2 Home Screen — Dashboard</h3>
+<p>The home screen serves as the central hub. It displays:</p>
+<ul>
+<li><strong>"Gem of the Day"</strong> — A randomly selected heritage site card with historical significance and a "Plan a Visit" button</li>
+<li><strong>Quick-action tiles</strong> — Map, Planner, Scanner, Calendar, Explore</li>
+<li><strong>Heritage Stats</strong> — Visited sites count, scan count, and earned badges</li>
+</ul>
+<hr>
+<h3 id="33-map-screen--hidden-gems">3.3 Map Screen — Hidden Gems</h3>
+<p>An interactive OSMDroid map rendering India's heritage gems:</p>
+<ul>
+<li><strong>15 curated seed sites</strong> pre-loaded (Taj Mahal, Hampi, Ajanta Caves, Qutub Minar, Konark, etc.)</li>
+<li><strong>Live OpenStreetMap data</strong> fetched via Overpass API using a focused Overpass QL query</li>
+<li><strong>7-day local cache</strong> using Room Database to support offline access</li>
+<li>Each marker tap shows site name, festival info, and an "Add to Itinerary" shortcut button</li>
+</ul>
+<hr>
+<h3 id="34-ai-itinerary-planner">3.4 AI Itinerary Planner</h3>
+<p>Powered by Groq's Llama 3.3-70B model:</p>
+<ul>
+<li>User inputs <strong>destination, number of days,</strong> and <strong>interests</strong></li>
+<li>AI generates a detailed multi-day itinerary with Morning / Afternoon / Evening breakdown</li>
+<li>Includes local food recommendations, hidden gem spots, GI artisan visits, and festival alerts</li>
+<li>Pre-filled navigation from Map and Cultural Calendar screens via deep links</li>
+</ul>
+<hr>
+<h3 id="35-gi-tag-scanner">3.5 GI Tag Scanner</h3>
+<ul>
+<li><strong>CameraX</strong> provides real-time camera preview</li>
+<li><strong>ML Kit Barcode Scanner</strong> (<code>FORMAT_QR_CODE</code>) processes each frame</li>
+<li>Decoded QR code value is mapped to the Handicraft database</li>
+<li>Displays product name, GI tag, artisan ID, price, and Swadeshi verification badge</li>
+</ul>
+<hr>
+<h3 id="36-cultural-calendar">3.6 Cultural Calendar</h3>
+<p>A scrollable directory of India's major festivals:</p>
+<ul>
+<li><strong>Diwali, Holi, Durga Puja, Navratri, Onam, Pongal, Eid, Christmas,</strong> and 15+ more festivals</li>
+<li>Each entry shows festival emoji, month, region, and a short description</li>
+<li><strong>"Plan a Trip"</strong> button pre-fills the AI Itinerary Planner with the festival's associated location</li>
+</ul>
+<hr>
+<h3 id="37-heritage-passport">3.7 Heritage Passport</h3>
+<p>A gamified user profile screen:</p>
+<ul>
+<li><strong>Accumulated Points</strong> — earned by visiting sites and scanning GI tags</li>
+<li><strong>Unlocked Badges</strong> — e.g., <code>Taj_Mahal_Explorer</code>, <code>Kanjeevaram_Scan</code>, <code>Hampi_Pioneer</code></li>
+<li><strong>Visit Count</strong> &amp; <strong>Scan Count</strong> — persisted in Room Database for offline access</li>
+<li>Synced via Firebase Firestore when online</li>
+</ul>
+<hr>
+<div style="page-break-after:always"></div>
+
+<h2 id="4-conclusion">4. Conclusion</h2>
+<p>BharatSync successfully demonstrates how modern Android development technologies can be combined with AI and open-data APIs to build a culturally meaningful, production-grade application. The project achieved all its core objectives:</p>
+<ol>
+<li><p><strong>Cultural Discovery</strong> — Users explore 15+ curated hidden gems on a live map, with real-time OpenStreetMap enrichment, without requiring any paid mapping API.</p>
+</li>
+<li><p><strong>AI-Powered Planning</strong> — The Groq LLM integration (Llama 3.3-70B) delivers high-quality, Atmanirbhar Bharat-themed travel itineraries at zero cost, replacing expensive proprietary AI services.</p>
+</li>
+<li><p><strong>GI Tag Ecosystem</strong> — The ML Kit barcode scanner bridges the physical and digital worlds for Swadeshi products, directly supporting local artisan discoverability.</p>
+</li>
+<li><p><strong>Gamification &amp; Engagement</strong> — The Heritage Passport system (points, badges, visit tracking) creates a compelling loop for repeat engagement, encouraging users to explore more of India's cultural heritage.</p>
+</li>
+<li><p><strong>Offline-First Architecture</strong> — Room Database with intelligent 7-day cache TTL ensures the app is fully functional without an internet connection — critical for heritage sites in remote India.</p>
+</li>
+</ol>
+<p>The development process reinforced best practices in <strong>Clean Architecture</strong>, <strong>MVVM</strong>, <strong>Dependency Injection with Hilt</strong>, and <strong>reactive programming with Kotlin Coroutines and StateFlow</strong>. The result is a modular, testable, and scalable Android application aligned with India's Digital India and Atmanirbhar Bharat missions.</p>
+<hr>
+<h2 id="5-future-scope">5. Future Scope</h2>
+<p>BharatSync has been designed as a living platform. The following enhancements are planned:</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Feature</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>1</td>
+<td><strong>Community Reviews</strong></td>
+<td>Users post reviews and photos for heritage sites, building a crowdsourced knowledge base</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>AR Heritage Tours</strong></td>
+<td>Augmented Reality overlays at heritage sites using ARCore</td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Artisan Direct Marketplace</strong></td>
+<td>In-app e-commerce for GI-tagged products, connecting artisans with buyers</td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Multilingual Support</strong></td>
+<td>Itineraries in Hindi, Tamil, Telugu, Bengali, and other regional languages</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Offline Map Tiles</strong></td>
+<td>Pre-download OSMDroid tiles for key heritage regions</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Social Sharing</strong></td>
+<td>Share Heritage Passport badges to social platforms for organic growth</td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Government Integration</strong></td>
+<td>Sync with ASI (Archaeological Survey of India) official data feeds</td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>Festival Notifications</strong></td>
+<td>Push notifications for upcoming local festivals based on user's region</td>
+</tr>
+<tr>
+<td>9</td>
+<td><strong>AI Photo Analysis</strong></td>
+<td>ML Kit image labeling to auto-identify heritage sites from user photos</td>
+</tr>
+<tr>
+<td>10</td>
+<td><strong>Wearable Support</strong></td>
+<td>Wear OS companion app to display nearby heritage gems on a smartwatch</td>
+</tr>
+</tbody></table>
+<hr>
+<h2 id="6-github-url-link">6. GitHub URL Link</h2>
+<blockquote>
+<p><strong>Repository:</strong> <a href="https://github.com/shyam-charan/BharatSync">https://github.com/shyam-charan/BharatSync</a></p>
+</blockquote>
+<p><em>(Link to be updated upon public repository creation)</em></p>
+<hr>
+<h2 id="references">References</h2>
+<ol>
+<li>Android Developers Documentation — <em>Jetpack Compose, CameraX, Room, Navigation</em> — <a href="https://developer.android.com">https://developer.android.com</a></li>
+<li>Google ML Kit — <em>Barcode Scanning API</em> — <a href="https://developers.google.com/ml-kit/vision/barcode-scanning">https://developers.google.com/ml-kit/vision/barcode-scanning</a></li>
+<li>Groq Documentation — <em>Llama 3.3-70B API</em> — <a href="https://console.groq.com/docs">https://console.groq.com/docs</a></li>
+<li>OpenStreetMap Overpass API — <a href="https://overpass-api.de">https://overpass-api.de</a></li>
+<li>OSMDroid — <em>Android Maps Library</em> — <a href="https://github.com/osmdroid/osmdroid">https://github.com/osmdroid/osmdroid</a></li>
+<li>Firebase Authentication — <em>Google Firebase Docs</em> — <a href="https://firebase.google.com/docs/auth">https://firebase.google.com/docs/auth</a></li>
+<li>Dagger Hilt — <em>Dependency Injection for Android</em> — <a href="https://dagger.dev/hilt">https://dagger.dev/hilt</a></li>
+<li>AICTE — <em>Student Innovation Challenge Guidelines</em> — <a href="https://www.aicte-india.org">https://www.aicte-india.org</a></li>
+</ol>
+<hr>
+<p><em>End of Report</em></p>
+<p><em>K. Shyam Charan Reddy | 12322637 | CSE225 | Lovely Professional University | Spring 2025</em></p>
+
+	
+
+</body></html>
